@@ -3,14 +3,14 @@
 # instead of attempting slow source builds that kill the installer.
 --extra-index-url https://download.pytorch.org/whl/cpu
 
-streamlit>=1.37,<2
+streamlit>=1.68,<2
 # NOTE: <5 — OpenCV 5.x removed the Haar CascadeClassifier API this app uses.
-opencv-python-headless>=4.9,<5
-numpy>=1.26
-pillow>=10
-torch>=2.5
-torchvision>=0.20
-streamlit-webrtc>=0.47
-transformers>=4.44
-huggingface_hub>=0.24
-safetensors>=0.4
+opencv-python-headless>=4.14,<5
+numpy>=2.4
+pillow>=13
+torch>=2.15
+torchvision>=0.29.2
+streamlit-webrtc>=0.79
+transformers>=5.25
+huggingface_hub>=2.5
+safetensors>=0.8
